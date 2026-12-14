@@ -15,7 +15,7 @@ purposes.
 
 Ensure you have the following installed:
 
-- Java 21
+- Java 25
 - Maven
 - Docker
 
